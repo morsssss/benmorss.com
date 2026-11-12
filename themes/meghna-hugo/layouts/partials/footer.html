@@ -25,8 +25,8 @@
 
 {{"<!-- Essential Scripts -->" | safeHTML}}
 {{"<!-- Google Map API -->" | safeHTML}}
-{{ if .Site.Data.contact.contact.map.enable }}
-<script type="text/javascript"  src="{{ .Site.Data.contact.contact.map.gmapAPI | absURL }}"></script>
+{{ if hugo.Data.contact.contact.map.enable }}
+<script type="text/javascript"  src="{{ hugo.Data.contact.contact.map.gmapAPI | absURL }}"></script>
 {{ end }}
 {{ "<!-- JS Plugins -->" | safeHTML }}
 {{ range .Site.Params.plugins.js}}

@@ -1,5 +1,5 @@
-{{ if .Site.Data.funfacts.funfacts.enable }}
-{{ with .Site.Data.funfacts.funfacts }}
+{{ if hugo.Data.funfacts.funfacts.enable }}
+{{ with hugo.Data.funfacts.funfacts }}
 {{"<!-- Start Counter Section -->" | safeHTML}}
 <section id="counter" class="parallax-section bg-1 section overly" style='background-image: url("{{ .bg_Image | relURL }}")'>
     <div class="container">

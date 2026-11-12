@@ -1,5 +1,5 @@
-{{ if .Site.Data.music.portfolio.enable }}
-{{ with .Site.Data.music.portfolio }}
+{{ if hugo.Data.music.portfolio.enable }}
+{{ with hugo.Data.music.portfolio }}
 {{"<!-- Music Section -->" | safeHTML}}
 <section class="portfolio section" id="music">
 	<div class="container">
@@ -22,7 +22,7 @@
 						<input type="radio" name="shuffle-filter" value="all" checked="checked" />All
 					</label>
 					{{ range .filter_List }}
-					<label class="btn {{ if eq .filter_Type $.Site.Data.music.portfolio.filter_Start }} active {{ end }}">
+					<label class="btn {{ if eq .filter_Type hugo.Data.music.portfolio.filter_Start }} active {{ end }}">
 						<input type="radio" name="shuffle-filter" value="{{.filter_Type}}" />{{ .filter_Title }}
 					</label>
 					{{ end }}

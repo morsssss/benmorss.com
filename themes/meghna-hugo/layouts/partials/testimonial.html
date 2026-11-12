@@ -1,5 +1,5 @@
-{{ if .Site.Data.testimonial.testimonial.enable }}
-{{ with .Site.Data.testimonial.testimonial }}
+{{ if hugo.Data.testimonial.testimonial.enable }}
+{{ with hugo.Data.testimonial.testimonial }}
 {{"<!-- Start Testimonial -->" | safeHTML}}
 <section id="testimonial" class="testimonial overly section bg-2"
 	style='background-image: url("{{ .bg_Image | absURL }}")'>
