@@ -136,3 +136,8 @@ logo = "apple-touch-icon.png"
     [markup.goldmark.renderer]
       unsafe = true
 
+
+############################# security ##########################
+# Newer Hugo versions block .html content files by default; this site has some.
+[security]
+  allowContent = ['.*']

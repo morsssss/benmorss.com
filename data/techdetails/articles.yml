@@ -10,6 +10,9 @@ articles :
   - title: "Build a real-time audio fact-checking agent"
     href: https://docs.mistral.ai/resources/cookbooks/mistral-audio-realtime-fact-checker-01-realtime-fact-checker
 
+  - title : All about Model Context Protocol (MCP)
+    href : https://medium.com/@benmorss/all-about-model-context-protocol-mcp-846426576bd4
+
   - title : Test your site speed automatically with Speed Demon
     href : https://medium.com/dev-channel/introducing-speed-demon-a36d95dd0174
 
