@@ -9,7 +9,8 @@ jQuery(function ($) {
 	/*  so visitors don't see blank video areas.
 	/* ========================================================================= */
 
-	if ($('.carousel iframe').length) {
+	// jQuery 3 runs ready handlers asynchronously, so load may have already fired.
+	if ($('.carousel iframe').length && document.readyState !== 'complete') {
 		$(window).on('load', function () {
 			$('.preloader').fadeOut(100);
 		});
