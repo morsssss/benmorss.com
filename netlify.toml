@@ -1,0 +1,13 @@
+# Netlify build settings. Settings in [build] apply to all deploy contexts
+# (production, deploy previews, branch deploys) unless overridden.
+[build]
+  # Folder containing the site that Hugo generates.
+  publish = "public"
+
+  # --gc removes unused files from Hugo's cache; --minify shrinks HTML/CSS/JS.
+  command = "hugo --gc --minify"
+
+[build.environment]
+  # Keep this in sync with the Hugo version you use locally (`hugo version`).
+  # Tested locally with 0.171.2 on 2026-12-09: clean build, no warnings.
+  HUGO_VERSION = "0.171.2"
