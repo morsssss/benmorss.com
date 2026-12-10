@@ -11,3 +11,12 @@
   # Keep this in sync with the Hugo version you use locally (`hugo version`).
   # Tested locally with 0.171.2 on 2026-12-09: clean build, no warnings.
   HUGO_VERSION = "0.171.2"
+
+# Previews and branch deploys use their own URL as the base URL. Otherwise
+# assets load from https://benmorss.com, and browsers block the icon fonts
+# because they come from a different origin (CORS).
+[context.deploy-preview]
+  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
+
+[context.branch-deploy]
+  command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
