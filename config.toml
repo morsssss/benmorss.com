@@ -8,14 +8,16 @@ header = "Ben Morss"
 
 # post excerpt
 summaryLength = "15"
-# disqus short name
-disqusShortname = "benmorss"
 # default content language
 defaultContentLanguage = "en"
 
 # post pagination
 [pagination]
   pagerSize = "6"
+
+# disqus short name (used by Hugo's built-in _internal/disqus.html template)
+[services.disqus]
+  shortname = "benmorss"
 
 ############################# Plugins ##########################
 # css plugins

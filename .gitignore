@@ -1,6 +1,10 @@
 # *.report.html keeps me from committing Lighthouse reports
 
 .DS_Store
-public/*
-.vscode/*
+public/
+.vscode/
 *report.html
+.hugo_build.lock
+# Ignore local Claude settings, but commit project skills
+.claude/*
+!.claude/skills/
