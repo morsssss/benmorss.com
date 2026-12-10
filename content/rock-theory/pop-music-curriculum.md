@@ -133,9 +133,11 @@ Selfishly, I’d be super excited to see students expand their harmonic options 
 
 A great class would require more thought. Starter ideas:
 
-**Key areas** - and ambiguous key areas. Pop normally shuns the classical tools that firmly establish a tonal center, like V7 - I. They normally don’t sound idiomatic (unless you’re Vampire Weekend). For some songs, like [Imagine Dragons’ “Enemy”](/rock-theory/imagine-bruno/), the key cannot be definitely established, but exploring scenarios yields valuable insights.
+##### Key areas
+...and ambiguous key areas. Pop normally shuns the classical tools that firmly establish a tonal center, like V7 - I. They normally don’t sound idiomatic (unless you’re Vampire Weekend). For some songs, like [Imagine Dragons’ “Enemy”](/rock-theory/imagine-bruno/), the key cannot be definitely established, but exploring scenarios yields valuable insights.
 
-**Chords built on the scale** corresponding to the song’s key area, or one of its possible key areas, loosely like this:
+##### Chords built on the scale
+...corresponding to the song’s key area, or one of its possible key areas, loosely like this:
 
 - Major: I, ii, iii, IV, V, vi
 - Minor: i, ii, III, iv, v / V, VI, VII
@@ -145,7 +147,7 @@ A great class would require more thought. Starter ideas:
 
 In minor, the v will feel more modal, and the V will feel more tonal. And although I’ve specified chords for Dorian and Mixolydian, and these mode names are worth mentioning, people should really feel free to use whichever chords sound best to their ears. They already feel Dorian and Mixolydian; they just don’t know these are names and categories.
 
-**Common chord cycles** using those scale chords
+##### Common chord cycles using those scale chords
 
 - various combinations of I, IV, and VI
 - combinations of I, ii, IV, and vi
@@ -154,22 +156,23 @@ In minor, the v will feel more modal, and the V will feel more tonal. And althou
 - i - ii - iii - IV
 - more!
 
-**Chords not in the scale**
+##### Chords not in the scale
 
 - the punk strategy of building major or power chords on a bass or melodic line, even a chromatic one
 - the applied dominant, which may not resolve V-I, as in [the "Creep" progression](https://youtu.be/qt0iOM-qO44?t=136): I - III (really V of vi, resolving quasi-deceptively to IV) - IV - iv
 - mixture: borrowing chords from the parallel minor or major
 - so many other wondrous possibilities
 
-**More**
+##### More
 
 - harmony built on IV-I and “backwards”, “cooler” progressions like V-IV-I (which reverse the classical IV-V-I and other progressions which march toward the dominant)
 - common chord cycles and patterns that use non-scale chords
 - IV - iv - I, the "Beatles cadence"
 
-**Classical concepts**. We should look quickly at cadences, deceptive cadences, augmented sixths, and more, because these are still in our ears, and pop harmonies refer to these.
+##### Classical concepts
+We should look quickly at cadences, deceptive cadences, augmented sixths, and more, because these are still in our ears, and pop harmonies refer to these.
 
-**Advanced topics**
+##### Advanced topics
 
 - Chords that lead back to I and yet are not V. There are so many wonderful ways to substitute other chords for the dominant - IV, V of V, more!
 - Key changes: how they're motivated - or done [just for the hell of it](/rock-theory/madness-key-changes/), with zero preparation. Think of verses and choruses in different keys, 1980s-style, or bumping up the final chorus by a step or three.
